@@ -1,0 +1,37 @@
+PID,first_seen_date,sources,n_sources,has_recorded_diagnosis,has_self_report,has_medicine,has_type1_code,evidence_category
+B00003,2022-01-06,nhse_eng_inpat + questionnaire,2,True,True,True,False,Recorded diagnosis (hospital or death record)
+B00026,2021-10-15,nhse_eng_inpat + nhse_eng_primcare_meds + questionnaire,3,True,False,True,False,Recorded diagnosis (hospital or death record)
+B00029,2021-01-01,nhse_eng_inpat + nhse_eng_primcare_meds + questionnaire,3,True,True,True,False,Recorded diagnosis (hospital or death record)
+B00061,2022-01-01,nhse_eng_primcare_meds + questionnaire,2,False,True,True,False,"Self-reported, no hospital or death record"
+B00080,2021-03-12,nhse_eng_inpat + nhse_eng_primcare_meds + questionnaire,3,True,True,True,False,Recorded diagnosis (hospital or death record)
+B00086,2021-07-08,nhse_eng_inpat + questionnaire,2,True,True,True,False,Recorded diagnosis (hospital or death record)
+B00091,2020-10-31,nhse_eng_inpat + questionnaire,2,True,True,True,False,Recorded diagnosis (hospital or death record)
+B00095,2022-01-01,nhse_eng_inpat + nhse_eng_primcare_meds + questionnaire,3,True,False,True,False,Recorded diagnosis (hospital or death record)
+B00118,2022-01-01,nhse_eng_primcare_meds + questionnaire,2,False,True,True,False,"Self-reported, no hospital or death record"
+B00142,2023-01-01,nhse_eng_primcare_meds + questionnaire,2,False,True,True,False,"Self-reported, no hospital or death record"
+B00145,2022-10-15,questionnaire,1,False,True,False,False,"Self-reported, no hospital or death record"
+B00158,2022-01-01,nhse_eng_primcare_meds + questionnaire,2,False,True,True,False,"Self-reported, no hospital or death record"
+B00162,2022-12-24,nhse_eng_inpat + nhse_eng_primcare_meds + questionnaire,3,True,True,True,False,Recorded diagnosis (hospital or death record)
+B00170,2022-01-01,nhse_eng_primcare_meds + questionnaire,2,False,True,True,False,"Self-reported, no hospital or death record"
+B00180,2023-01-01,nhse_eng_primcare_meds + questionnaire,2,False,True,True,False,"Self-reported, no hospital or death record"
+B00190,2022-01-01,nhse_eng_inpat + nhse_eng_primcare_meds + questionnaire,3,True,True,True,False,Recorded diagnosis (hospital or death record)
+B00200,2022-01-01,nhse_eng_primcare_meds + questionnaire,2,False,True,True,False,"Self-reported, no hospital or death record"
+B00222,2022-11-06,questionnaire,1,False,True,False,False,"Self-reported, no hospital or death record"
+B00226,2022-01-01,nhse_eng_inpat + nhse_eng_primcare_meds + questionnaire,3,True,True,True,False,Recorded diagnosis (hospital or death record)
+B00239,2021-01-01,nhse_eng_inpat + nhse_eng_primcare_meds + questionnaire,3,True,True,True,False,Recorded diagnosis (hospital or death record)
+B00245,2020-08-24,nhse_eng_inpat + nhse_eng_primcare_meds + questionnaire,3,True,True,True,False,Recorded diagnosis (hospital or death record)
+B00251,2023-01-01,nhse_eng_primcare_meds,1,False,False,True,False,Medicine only: needs review
+B00258,2023-01-01,nhse_eng_primcare_meds + questionnaire,2,False,True,True,False,"Self-reported, no hospital or death record"
+B00261,2023-01-01,nhse_eng_primcare_meds + questionnaire,2,False,True,True,False,"Self-reported, no hospital or death record"
+B00267,2022-01-01,nhse_eng_primcare_meds + questionnaire,2,False,True,True,False,"Self-reported, no hospital or death record"
+B00269,2021-01-01,nhse_eng_primcare_meds + questionnaire,2,False,True,True,False,"Self-reported, no hospital or death record"
+B00287,2021-01-01,nhse_eng_inpat + nhse_eng_primcare_meds + questionnaire,3,True,False,True,False,Recorded diagnosis (hospital or death record)
+P0001,2024-02-10,nhse_eng_inpat,1,True,False,False,False,Recorded diagnosis (hospital or death record)
+P0002,2023-11-03,nhse_eng_inpat,1,True,False,False,False,Recorded diagnosis (hospital or death record)
+P0003,2023-01-01,nhse_eng_primcare_meds,1,False,False,True,False,Medicine only: needs review
+P0004,2023-01-15,questionnaire,1,False,True,False,False,"Self-reported, no hospital or death record"
+P0005,2024-06-01,nhse_eng_inpat,1,True,False,False,True,Conflicting: type 1 and type 2 codes
+P0007,2022-12-01,nhse_eng_inpat + questionnaire,2,True,True,True,False,Recorded diagnosis (hospital or death record)
+P0009,2025-01-20,nhse_engwal_deaths,1,True,False,False,False,Recorded diagnosis (hospital or death record)
+P0012,2024-03-01,nhse_eng_inpat,1,True,False,False,False,Recorded diagnosis (hospital or death record)
+P0013,2023-09-01,nhse_eng_inpat + nhse_eng_primcare_meds + questionnaire,3,True,True,True,False,Recorded diagnosis (hospital or death record)

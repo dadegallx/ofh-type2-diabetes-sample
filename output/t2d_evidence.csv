@@ -1,0 +1,129 @@
+PID,event_date,date_precision,source_table,source_field,source_row_id,code,code_system,codelist,evidence_type
+B00003,2022-01-06,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000016,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00003,2022-01-06,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000016,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+B00003,2023-04-20,day,nhse_eng_inpat,DIAG_4_02,I000010,E119,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+B00026,2021-10-15,day,nhse_eng_inpat,DIAG_4_02,I000014,E118,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+B00026,2022-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000012,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00026,2022-01-25,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000039,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+B00026,2022-02-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000013,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00026,2022-03-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000014,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00029,2021-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000015,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00029,2021-02-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000016,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00029,2021-02-23,day,nhse_eng_inpat,DIAG_4_02,I000015,E119,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+B00029,2021-12-13,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000042,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00029,2021-12-13,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000042,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+B00061,2022-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000024,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00061,2022-12-22,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000074,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00061,2022-12-22,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000074,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+B00080,2021-03-12,day,nhse_eng_inpat,DIAG_4_02,I000025,E11,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+B00080,2022-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000028,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00080,2022-02-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000029,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00080,2022-03-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000030,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00080,2022-03-13,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000093,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00080,2022-03-13,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000093,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+B00086,2021-07-08,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000099,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00086,2021-07-08,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000099,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+B00086,2023-01-31,day,nhse_eng_inpat,DIAG_4_02,I000027,E119,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+B00091,2020-10-31,day,nhse_eng_inpat,DIAG_4_02,I000028,E11,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+B00091,2021-06-15,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000104,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00091,2021-06-15,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000104,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+B00095,2022-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000033,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00095,2022-02-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000034,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00095,2022-02-06,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000108,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+B00095,2022-03-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000035,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00095,2022-11-19,day,nhse_eng_inpat,DIAG_4_02,I000029,E118,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+B00118,2022-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000041,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00118,2022-02-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000042,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00118,2022-09-13,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000131,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00142,2023-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000047,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00142,2023-02-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000048,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00142,2023-07-11,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000155,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00142,2023-07-11,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000155,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+B00145,2022-10-15,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000158,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00158,2022-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000052,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00158,2022-02-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000053,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00158,2022-03-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000054,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00158,2022-10-18,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000171,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00158,2022-10-18,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000171,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+B00162,2022-12-24,day,nhse_eng_inpat,DIAG_4_02,I000039,E118,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+B00162,2023-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000055,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00162,2023-04-13,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000175,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00162,2023-04-13,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000175,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+B00170,2022-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000058,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00170,2022-09-29,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000183,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00180,2023-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000061,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00180,2023-02-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000062,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00180,2023-02-01,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000193,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00180,2023-02-01,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000193,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+B00180,2023-03-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000063,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00180,2023-04-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000064,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00190,2022-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000066,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00190,2022-02-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000067,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00190,2022-06-15,day,nhse_eng_inpat,DIAG_4_02,I000047,E119,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+B00190,2022-06-18,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000203,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00190,2022-06-18,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000203,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+B00200,2022-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000069,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00200,2022-02-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000070,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00200,2022-03-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000071,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00200,2022-04-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000072,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00200,2022-08-01,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000213,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00222,2022-11-06,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000235,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00226,2022-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000080,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00226,2022-01-13,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000239,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00226,2022-02-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000081,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00226,2022-03-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000082,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00226,2022-04-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000083,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00226,2022-06-25,day,nhse_eng_inpat,DIAG_4_02,I000053,E118,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+B00239,2021-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000084,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00239,2021-02-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000085,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00239,2021-03-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000086,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00239,2021-07-17,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000252,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00239,2021-07-17,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000252,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+B00239,2022-06-13,day,nhse_eng_inpat,DIAG_4_02,I000056,E11,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+B00245,2020-08-24,day,nhse_eng_inpat,DIAG_4_02,I000058,E119,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+B00245,2021-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000089,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00245,2021-02-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000090,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00245,2021-06-01,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000258,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00245,2021-06-01,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000258,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+B00251,2023-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000092,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00258,2023-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000095,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00258,2023-02-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000096,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00258,2023-05-16,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000271,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00261,2023-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000097,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00261,2023-06-25,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000274,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00261,2023-06-25,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000274,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+B00267,2022-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000101,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00267,2022-02-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000102,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00267,2022-07-28,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000280,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00267,2022-07-28,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000280,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+B00269,2021-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000104,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00269,2021-02-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000105,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00269,2021-03-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000106,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00269,2021-04-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000107,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00269,2021-07-26,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000282,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+B00269,2021-07-26,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000282,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+B00287,2021-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000109,42089711000001108,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00287,2021-02-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000110,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00287,2021-03-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000111,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+B00287,2021-07-05,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000300,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+B00287,2022-01-27,day,nhse_eng_inpat,DIAG_4_02,I000068,E118,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+P0001,2024-02-10,day,nhse_eng_inpat,DIAG_4_01,I000001,E119,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+P0002,2023-11-03,day,nhse_eng_inpat,DIAG_4_07,I000002,E11,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+P0003,2023-01-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000001,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+P0003,2023-02-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000002,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+P0004,2023-01-15,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000004,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+P0005,2021-06-01,day,nhse_eng_inpat,DIAG_4_01,I000003,E109,ICD-10,reducehf/type-1-diabetes-icd10/6cd3a5f9,type1_code
+P0005,2024-06-01,day,nhse_eng_inpat,DIAG_4_01,I000004,E119,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+P0006,2022-09-09,day,nhse_eng_inpat,DIAG_4_01,I000005,E109,ICD-10,reducehf/type-1-diabetes-icd10/6cd3a5f9,type1_code
+P0007,2022-12-01,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000007,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+P0007,2022-12-01,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000007,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+P0007,2024-04-04,day,nhse_eng_inpat,DIAG_4_03,I000006,E119,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+P0009,2025-01-20,day,nhse_engwal_deaths,S_COD_CODE_2,D000001,E112,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+P0012,2024-03-01,day,nhse_eng_inpat,DIAG_4_01,I000007,E119,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+P0012,2024-09-01,day,nhse_eng_inpat,DIAG_4_02,I000008,E119,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
+P0013,2023-09-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000004,42084911000001109,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+P0013,2023-09-01,month,nhse_eng_primcare_meds,PrescribeddmdCode,M000005,42082911000001100,dm+d,opensafely/diabetes-medicines-excluding-insulin/0d22ea56,dispensed_medicine
+P0013,2023-10-10,reported_on,questionnaire,DIAG_ENDOCR_1_M,Q000013,2,OFH codings,ofh-codings-release-14,self_reported_diagnosis
+P0013,2023-10-10,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000013,5,OFH codings,ofh-codings-release-14,self_reported_medicine
+P0013,2023-10-10,reported_on,questionnaire,MEDICAT_DIAB_1_M,Q000013,9,OFH codings,ofh-codings-release-14,self_reported_medicine
+P0013,2024-05-05,day,nhse_eng_inpat,DIAG_4_01,I000009,E116,ICD-10,reducehf/type-2-diabetes-icd10/53c432c4,recorded_diagnosis
