@@ -53,7 +53,3 @@ Example outputs are already in `output/`.
 - **The clinical definition.** Which codes count, and how much weight a self-report or a prescription deserves, is for clinicians and researchers. This is the plumbing that makes their definition repeatable and auditable.
 - **Outpatients and A&E.** Outpatients is the same ICD-10 pattern, and A&E uses SNOMED CT. I left both out to keep the sample small.
 - **Scale and security.** On the real platform this would run inside the TRE, with access controls, data quality checks and release versioning around it.
-
-## The question I'd ask first
-
-Does Our Future Health want to provide derived variables like this to researchers, or leave them to researchers on purpose and keep the release minimally processed? The answer changes what's worth building.
